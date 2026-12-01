@@ -1,4 +1,4 @@
-# [University]-[Session]-[Course]
+# PU-Fall-2026-IP
 
 ---
 
@@ -8,27 +8,27 @@ This repository contains all the code and other relevant resources discussed or 
 
 ## Course Information
 
-- **Course Title**: _[CourseTitle]_
+- **Course Title**: _Internet Programming (IP)_
 
-- **Course Code**: _[CourseCode]_
+- **Course Code**: _CSE 3210 (V4)_
 
-- **Course Type**: _[General Education/Core/Capstone/Elective]_
+- **Course Type**: _Core_
 
-- **Course Status**: _[Theory/Sessional]_
+- **Course Status**: _Sessional_
 
-- **Credit/s**: _[Credit/s]_	
+- **Credit/s**: _1.5_	
 
-- **Hour/Credit**: _[Hour/Credit]_	
+- **Hour/Credit**: _28_	
 
-- **Total Classes**: _[NoOfCLasses]_	
+- **Total Classes**: _14_	
 
-- **Total Weeks**: _[NoOfWeeks]_	
+- **Total Weeks**: _14_	
 
-- **Total Contact Hours**: _[ContactHours]_
+- **Total Contact Hours**: _42_
 
-- **Prerequisite**: _[CourseCode] - [CourseTitle]_                              
+- **Prerequisite**: _CSE 1113 - Programming Fundamentals_                              
 
-- **Session**: _[Session]_
+- **Session**: _Fall 2026_
 
 For a detailed overview of the course objectives, outcomes, structure, and assessment criteria, refer to the Lesson Plan.
 
