@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"extensions": {
+		"recommendations": [
+			"esbenp.prettier-vscode",
+			"formulahendry.auto-rename-tag",
+			"hossaini.bootstrap-intellisense",
+			"bradlc.vscode-tailwindcss",
+			"glenn2223.live-sass",
+			"ritwickdey.liveserver",
+			"postman.postman-for-vscode",
+			"formulahendry.code-runner",
+		]
+	}
+}
