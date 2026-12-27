@@ -1,7 +1,5 @@
 # Module 2 Notes: HTML and CSS Fundamentals (HTML5 and CSS3)
 
-## Code Link: [Github](https://github.com/avishekchy45/Spring-2026-IP/tree/main/module-2)
-
 ## Project Setup Instructions: [Getting Started](getting-started.md)
 
 ## HTML Document Structure ([Code](index.html))
